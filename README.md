@@ -1,6 +1,6 @@
 # Hello 👋, I'm Vaishnavi Shinde
 
-Welcome to my GitHub profile. I'm a **Full Stack Developer** with 1.5+ years of professional experience building production-grade applications across frontend, backend, databases, and infrastructure. Currently pursuing **Master of Computer Application (MCA)** at Indira College of Engineering and Management, SPPU.
+Welcome to my GitHub profile. I'm a **Full Stack Developer** with ~2 years of professional experience building production-grade applications across frontend, backend, databases, and infrastructure. Holds a **Master of Computer Application (MCA)** from Indira College of Engineering and Management, SPPU.
 
 ---
 
@@ -8,11 +8,15 @@ Welcome to my GitHub profile. I'm a **Full Stack Developer** with 1.5+ years of 
 
 ### Master of Computer Application (MCA)
 **Indira College of Engineering and Management, Savitribai Phule Pune University**  
-*2025 - Pursuing*
+*2025 · CGPA: 8.32*
 
 ### Bachelor of Science (BSc)
 **Y.C.I. Science College**  
 *2022 · CGPA: 9.48*
+
+### Professional Courses
+**Marvellous Infosystems, Pune**  
+Python for Machine Learning · Linux System Programming · Angular MEAN Stack · Programming in C, C++ and Java
 
 ---
 
@@ -25,59 +29,52 @@ Welcome to my GitHub profile. I'm a **Full Stack Developer** with 1.5+ years of 
 Developing and maintaining production full-stack systems across frontend, backend, databases, and infrastructure.
 
 **Key Responsibilities:**
-- Develop and maintain backend microservices using **Node.js** and **FastAPI**
-- Develop and maintain frontend features using **Vue 3**, **React**, and **Quasar**
-- Design and integrate **REST APIs** between frontend and backend services
-- Work with **PostgreSQL** using Sequelize and SQLModel ORM
-- Implement microservices communication through **NATS messaging**
-- Implement new features and fix bugs across frontend, backend, and database layers
-- Write and maintain unit tests using **Mocha**, **Chai**, and **Vitest**
-- Debug production and development issues using **Grafana** and **Loki**
-- Collaborate through **Git** workflows (branches, cherry-picks, merges, deployment changes)
-- Configure email infrastructure including **Postfix**, **OpenDKIM**, **SMTP**, and **DNS records**
-- Prepare technical documentation including HLDs and implementation details
+- Develop REST APIs in **Node.js (Express.js)** and **FastAPI** and frontend features in **Vue 3** and **React** for microservices that communicate over **NATS**
+- Manage **PostgreSQL** schema changes with **Sequelize**, **SQLModel** and **Alembic** migrations, keeping them compatible with existing backend functionality
+- Diagnose and resolve production incidents by tracing logs and metrics in **Grafana** and **Loki** across frontend, backend and database layers
+- Write HLDs and implementation documents that serve as the reference for building and reviewing new features
 
 ---
 
 ## 🎯 Professional Projects
 
 ### 01 · Full Stack System
-**KPI Scorer - Performance Management System**
+**KPI Scorer - AI-Assisted KPI Performance Management System**
 
-A comprehensive KPI performance management system where employees submit KPIs, moderators score them, and the system generates AI-powered performance summaries.
+A KPI performance management system for KPI submission, multi-moderator evaluation, scoring and reporting, with AI access to application data through MCP (Model Context Protocol) tools.
 
 **Responsibilities:**
-- Worked across authentication, KPI scoring, validation, moderator scoring, reports, notifications, and organization hierarchy
-- Implemented and modified KPI and KSW backend APIs
+- Engineered **MCP tools** that connect AI models to application services, so users can retrieve KPIs, run scoring, track submission progress and look up historical scores through conversation instead of navigating the UI
+- Built KPI and KSW (KPI Submission Window) APIs for KPI submission, multi-moderator evaluation and scoring, plus Excel and PDF reports with role-based visibility of evaluation data
 - Fixed issues across frontend, backend, and database layers
-- Contributed to unit testing, CI-related issues, and technical documentation
+- Worked across authentication, scoring, validation, reports, and notifications
+- Contributed to unit testing, CI-related fixes, and technical documentation
 
 **Tech Stack:**
 ```
-Frontend: Vue 3 | Backend: Node.js | Database: PostgreSQL + Sequelize
-Infrastructure: Docker, NATS, Redis | Testing: Mocha, Chai
+Frontend: Vue 3 | Backend: Node.js, Express.js | Database: PostgreSQL + Sequelize
+Infrastructure: Docker, NATS, Redis | AI: MCP | Auth: OAuth 2.0 | Testing: Mocha, Chai, Vitest
 ```
 
-**Skills Demonstrated:** Full-Stack Development, Microservices Architecture, Testing, API Design
+**Skills Demonstrated:** Full-Stack Development, Microservices Architecture, AI Integration (MCP), Testing, API Design
 
 ---
 
 ### 02 · Infrastructure & Email System
-**Local Mail - Self-Hosted Email Platform**
+**Local Mail - Self-Hosted Transactional Email Platform**
 
 A production-grade self-hosted email sending platform designed as a private alternative to third-party transactional email services, providing domain management, API keys, templates, analytics, bounce tracking, and administration dashboard.
 
 **Responsibilities:**
-- Built and integrated React frontend from scratch with live backend APIs (zero mock data)
-- Worked on email domain verification process with DNS integration
-- Built production-grade email infrastructure including **SPF**, **DKIM**, and **DMARC** authentication
-- Worked on asynchronous task processing and domain verification pipeline
-- Implemented task queuing and email delivery optimization
+- Built the **React 18 + TypeScript** frontend from scratch against live FastAPI APIs, covering domain management, domain verification and email analytics
+- Configured **Postfix**, **OpenDKIM**, **SPF**, **DKIM** and **DMARC** with automated domain-verification workflows, so emails pass authentication checks and land in inboxes instead of spam
+- Integrated API-key-authenticated email APIs, enabling internal applications to send mail through the self-hosted platform instead of a paid third-party service
+- Diagnosed and fixed email-delivery and background-processing failures across **Celery** workers, Postfix routing and **Alembic** migrations
 
 **Tech Stack:**
 ```
 Frontend: React 18, TypeScript | Backend: FastAPI, Python
-Database: PostgreSQL + SQLModel | Message Queue: Celery, Redis
+Database: PostgreSQL + SQLModel, Alembic | Message Queue: Celery, Redis
 Infrastructure: Postfix, OpenDKIM, SMTP, Docker | Storage: MinIO
 ```
 
@@ -87,7 +84,23 @@ Infrastructure: Postfix, OpenDKIM, SMTP, Docker | Storage: MinIO
 
 ## 🔭 Academic & Personal Projects
 
-### 03 · Data Structures
+### 03 · Fintech Platform
+**FinStack / OrbisPlus - Fintech Wallet Platform** *(Go, React)*
+
+- Set up a **Go** backend with **React** admin/customer apps for wallet and ledger flows
+- **Tech Stack:** Go, Gin, GORM, PostgreSQL, Goose, Redis, JWT, React, Vite, Tailwind CSS, Swagger/OpenAPI
+
+---
+
+### 04 · AI-Powered CRM
+**CommNet - AI-Powered Multi-Channel CRM with a Unified Inbox** *(Go, React, AI)*
+
+- Built AI agents that answer customer queries on Telegram, using **RAG** search over **pgvector** and **MCP** tools to take real-time actions such as order tracking
+- **Tech Stack:** Go, React, PostgreSQL, pgvector, OpenAI, Gemini, MCP, RAG, Telegram Bot API
+
+---
+
+### 05 · Data Structures
 **Generalised Data Structures Library** *(DSA, C, C++)*
 
 Comprehensive implementation of fundamental and advanced data structures with operations.
@@ -99,7 +112,7 @@ Comprehensive implementation of fundamental and advanced data structures with op
 
 ---
 
-### 04 · Operating Systems
+### 06 · Operating Systems
 **Customised Virtual File System (CVFS)** *(C Programming)*
 
 File system implementation mimicking Linux functionality with custom shell command prompt.
@@ -112,7 +125,7 @@ File system implementation mimicking Linux functionality with custom shell comma
 
 ---
 
-### 05 · Desktop Application
+### 07 · Desktop Application
 **File Packer & Unpacker with Encryption** *(Java Programming)*
 
 GUI-based application for file compression, archiving, and security.
@@ -125,7 +138,7 @@ GUI-based application for file compression, archiving, and security.
 
 ---
 
-### 06 · Web Application
+### 08 · Web Application
 **Restaurant Record Management System** *(MEAN Stack)*
 
 Full-stack web application for restaurant data management with user authentication.
@@ -139,7 +152,7 @@ Full-stack web application for restaurant data management with user authenticati
 
 ---
 
-### 07 · Learning Management System
+### 09 · Learning Management System
 **Online Learning Platform** *(PHP, MySQL, HTML, CSS, JavaScript)*
 
 Web-based platform for course and student management.
@@ -152,7 +165,7 @@ Web-based platform for course and student management.
 
 ---
 
-### 08 · Console Application
+### 10 · Console Application
 **Customized Student Management System** *(C++, Data Structures)*
 
 Console-based application for student record management using Object-Oriented principles.
@@ -178,6 +191,7 @@ Console-based application for student record management using Object-Oriented pr
 | **Java** | Intermediate | OOP, GUI applications, Android basics |
 | **SQL** | Advanced | Database design, Query optimization |
 | **PHP** | Intermediate | Server-side web development |
+| **Go** | Intermediate | Backend services (Gin, GORM) |
 
 ### Frontend Technologies
 - **React 18** - Hooks, State Management, Component Architecture
@@ -188,6 +202,7 @@ Console-based application for student record management using Object-Oriented pr
 - **HTML5 / CSS3** - Semantic markup, Responsive design
 - **Material Design & Bootstrap** - UI/UX frameworks
 - **Framer Motion** - Animation library
+- **Tailwind CSS** - Utility-first CSS framework
 - **Vite** - Next-generation frontend tooling
 
 ### Backend Technologies
@@ -196,6 +211,9 @@ Console-based application for student record management using Object-Oriented pr
 - **FastAPI** - Modern Python web framework, Async support
 - **REST APIs** - RESTful API design and implementation
 - **Microservices** - Service-oriented architecture
+- **MCP (Model Context Protocol)** - Connecting AI models to application services
+- **OAuth 2.0 / JWT** - Authentication and authorization
+- **Cron jobs** - Scheduled background jobs
 - **PHP** - Server-side scripting
 
 ### Databases & ORM
@@ -221,6 +239,7 @@ Console-based application for student record management using Object-Oriented pr
 - **DKIM** - Domain Keys Identified Mail
 - **SPF** - Sender Policy Framework
 - **DMARC** - Domain-based Message Authentication
+- **DNS** - Records for email authentication
 - **dnspython** - DNS query library
 
 ### Testing & Quality
@@ -271,7 +290,7 @@ Diagnosed and resolved complex production issues including:
 - Performance debugging using Grafana and Loki
 
 ### AI-Powered Applications
-Worked on AI-powered KPI performance summaries and integrated language-model output into production systems. Understanding of how to leverage AI models for business intelligence and automation.
+Engineered MCP tools that connect AI models to application services in a live KPI management system, and built AI agents that use RAG search over pgvector and MCP tools to take real-time actions. Understanding of how to leverage AI models for business intelligence and automation.
 
 ### Infrastructure & Scalability
 Experience with microservices architecture, message queuing systems, distributed task processing, and container orchestration. Understanding of how systems scale and the infrastructure required.
@@ -285,7 +304,7 @@ Strong foundation in writing technical documentation (HLDs, implementation guide
 
 ```
 Frontend:      React 18, Vue 3, Angular, TypeScript, HTML/CSS
-Backend:       Node.js, FastAPI, Express.js, REST APIs, Microservices
+Backend:       Node.js, FastAPI, Express.js, Go, REST APIs, Microservices, MCP
 Databases:     PostgreSQL, MySQL, MongoDB (MEAN stack)
 Infrastructure: Docker, Git, CI/CD, AWS S3
 Messaging:     NATS, Celery, Redis
@@ -308,13 +327,13 @@ Testing:       Mocha, Chai, Vitest
 
 ## 📫 Get In Touch
 
-**Email:** [vaishnavi.shinde@indiraicem.ac.in](mailto:vaishnavi.shinde@indiraicem.ac.in)
+**Email:** [vaishnavi.shinde7274@gmail.com](mailto:vaishnavi.shinde7274@gmail.com)
 
 **LinkedIn:** [linkedin.com/in/vaishnavi-shinde1](https://www.linkedin.com/in/vaishnavi-shinde1)
 
 **GitHub:** [github.com/VaishnaviSShinde](https://github.com/VaishnaviSShinde)
 
-**Portfolio:** [vaishnavi5shinde.github.io](https://vaishnavi5shinde.github.io)
+**Portfolio:** [vaishnavisshinde.github.io](https://vaishnavisshinde.github.io)
 
 ---
 
